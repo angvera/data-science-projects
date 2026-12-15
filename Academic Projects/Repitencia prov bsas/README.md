@@ -62,8 +62,6 @@ Focusing on 2022 data, we found a small association between grade repetition and
 
 These results describe associations, not causal effects. Other factors we did not include, such as teacher capacity, socioeconomic context and access to transportation, could change these conclusions. Aggregation by municipality may also hide differences between schools.
 
-### Authors
-Angeles Vera, Victoria Milagros Carbonel and Giuliana Ferretti – *Laboratorio de Datos*, FCEN – UBA, 1C 2025.
 
 ---
 
@@ -125,5 +123,3 @@ Con los datos de 2022, encontramos una leve relación entre la repitencia y el p
 
 Estos resultados describen asociaciones, no efectos causales. Otros factores que no incluimos, como la capacidad docente, el contexto socioeconómico y la accesibilidad al transporte, podrían cambiar las conclusiones. Además, agregar por municipio puede ocultar diferencias entre escuelas.
 
-### Autoras
-Angeles Vera, Victoria Milagros Carbonel y Giuliana Ferretti – *Laboratorio de Datos*, FCEN – UBA, 1C 2025.
